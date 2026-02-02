@@ -1,0 +1,225 @@
+/* Thiết lập chung cho toàn trang */
+body {
+    margin: 0;
+    padding: 0;
+    background: #FFFFFF;
+    font-family: 'Arial', sans-serif;
+}
+
+/* --- PHẦN HEADER --- */
+/* Dải màu đỏ nền header */
+.header-wrapper {
+    height: 120px;
+    background: #B50D0D;
+    width: 100%;
+}
+
+/* Khung chứa nội dung header, căn giữa */
+.header {
+    width: 1200px;
+    height: 100px;
+    margin: 0 auto;
+}
+
+/* Logo bên trái */
+.logo {
+    float: left;
+    width: 400px;
+    margin: 0;
+    padding: 0;
+    line-height: 80px; /* Căn giữa chiều dọc cho chữ */
+}
+
+.logo h1 {
+    border: none;
+    background: none;
+    text-decoration: none;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    margin: 0; /* Thêm để bỏ margin mặc định của h1 */
+}
+
+/* Menu bên phải */
+.menu {
+    margin: 0 auto;
+    padding: 0;
+}
+
+.menu ul {
+    float: right; /* Đẩy menu sang phải */
+    margin: 0;
+    padding: 50px 0px 0px 0px; /* Đẩy xuống dưới 50px */
+    list-style: none; /* Bỏ dấu chấm đầu dòng */
+}
+
+.menu li {
+    float: left; /* Xếp các mục nằm ngang */
+    padding: 0;
+}
+
+.menu a {
+    margin-right: 1px;
+    padding: 10px 20px;
+    text-decoration: none; /* Bỏ gạch chân */
+    text-align: center;
+    font-size: 14px;
+    color: #FFFFFF;
+    display: block; /* Để padding hoạt động tốt */
+}
+
+.menu a:hover {
+    text-decoration: none;
+    color: #FFFFFF;
+    border-radius: 5px;
+    background-color: #690606; /* Màu nền khi di chuột vào */
+}
+
+/* --- PHẦN NỘI DUNG CHÍNH (PAGE) --- */
+.page {
+    width: 1000px;
+    margin: 0 auto; /* Căn giữa trang web */
+    padding: 60px 0px 0px 0px;
+    background: #FFFFFF;
+}
+
+/* Cột nội dung trái */
+.content {
+    float: left;
+    width: 600px;
+    padding: 0px 0px 8px 0px;
+}
+
+/* Định dạng bài viết */
+.post {
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.post h2 a {
+    border: none;
+    text-decoration: none;
+    color: #000063;
+    font-size: 24px;
+}
+
+.post h2 a:hover {
+    color: red;
+}
+
+.entry {
+    padding: 0px 0px 40px 0px;
+    text-align: justify; /* Căn đều 2 bên văn bản */
+}
+
+/* Nút bấm (Xem thêm, Bình luận) */
+.button, .button a { /* Gộp class button và links button */
+    display: block;
+    float: left;
+    width: 88px;
+    padding: 5px 5px; /* Chỉnh lại padding cho đẹp */
+    margin-right: 10px;
+    background: #4dc3ff; /* Màu xanh nhạt theo hình mẫu */
+    border-radius: 5px;
+    color: #0000b3;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Màu riêng cho nút Xem thêm ở dưới 3 cột (nếu cần giống mẫu đỏ) */
+.featured-content .button a {
+    background: #B50D0D; 
+    color: #FFFFFF;
+}
+
+/* --- SIDEBAR (THANH BÊN PHẢI) --- */
+.sidebar {
+    float: right;
+    width: 260px;
+    margin: 0;
+    padding: 40px;
+    background: #F0F0F0; /* Màu xám nhạt */
+    border-radius: 7px;
+}
+
+.sidebar h2 {
+    color: #000063;
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #aaabac; /* Đường gạch dưới tiêu đề */
+}
+
+.sidebar ul {
+    margin: 0;
+    padding: 0;
+    list-style: square; /* Dấu chấm vuông */
+    padding-left: 20px; /* Thụt lề để thấy dấu chấm */
+}
+
+.sidebar ul li {
+    line-height: 40px;
+    border-bottom: 1px solid #aaabac;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: #850D0D;
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}
+
+/* --- CLEAR (NGẮT FLOAT) --- */
+.clear {
+    clear: both;
+}
+
+/* --- FEATURED CONTENT (3 CỘT DƯỚI) --- */
+.featured-content {
+    overflow: hidden;
+    width: 1000px;
+    margin: 0 auto;
+    text-align: justify;
+    padding: 0px 0px 30px 0px;
+}
+
+.featured-content h2 {
+    padding: 20px 0px 0px 0px;
+    font-size: 25px;
+    color: #B50D0D;
+}
+
+/* Cột 1 */
+.featured-content .column1 {
+    float: left;
+    width: 300px;
+    margin-right: 50px;
+}
+/* Cột 2 */
+.featured-content .column2 {
+    float: left;
+    width: 300px;
+}
+/* Cột 3 */
+.featured-content .column3 {
+    float: right;
+    width: 300px;
+}
+
+/* --- FOOTER --- */
+.footer {
+    height: 50px;
+    margin: 0 auto;
+    padding: 25px 0 15px 0;
+    background: #B50D0D;
+}
+
+.footer p {
+    margin: 0;
+    padding-top: 10px;
+    letter-spacing: 1px;
+    text-align: center;
+    color: #FFFFFF;
+}
